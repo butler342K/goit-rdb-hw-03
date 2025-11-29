@@ -1,0 +1,1 @@
+SELECT DISTINCT category_id, price FROM shop_db.products ORDER BY price DESC LIMIT 10;

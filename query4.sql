@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS cnt FROM shop_db.products WHERE price BETWEEN 20 AND 100;
